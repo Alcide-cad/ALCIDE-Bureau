@@ -2,7 +2,7 @@
 
 **Consultez gratuitement vos DWG sur Windows.** Pour dessiner, modifier et enregistrer, connectez-vous avec votre compte ALCIDE Web.
 
-[**Télécharger ALCIDE Bureau 1.2.0 pour Windows 64 bits**](https://github.com/Alcide-cad/ALCIDE-Bureau/releases/download/v1.2.0-r6/Installer-ALCIDE-Bureau-1.2.0-Compte.exe) · [**Ouvrir ALCIDE Web**](https://alcide.scherer-be.fr/alcide-beta/) · [Demander un accès](https://alcide.scherer-be.fr/alcide-beta/demande)
+[**Télécharger ALCIDE Bureau 1.2.0 pour Windows 64 bits**](https://github.com/Alcide-cad/ALCIDE-Bureau/releases/download/v1.2.0-r7/Installer-ALCIDE-Bureau-1.2.0-Compte.exe) · [**Ouvrir ALCIDE Web**](https://alcide.scherer-be.fr/alcide-beta/) · [Demander un accès](https://alcide.scherer-be.fr/alcide-beta/demande)
 
 ## Quel mode choisir au démarrage ?
 
@@ -24,7 +24,7 @@ Vous préférez travailler sans installation ? [Utilisez ALCIDE Web](https://alc
 2. Ouvrez **ALCIDE Bureau 1.2.0 Compte** depuis le menu Démarrer. La 1.2.0 s’installe à côté de la 1.1.61 et conserve son propre profil.
 3. Choisissez **Visionneuse DWG** pour consulter un plan ou **Se connecter** pour l’éditer. Pour votre premier essai, travaillez sur une copie de votre DWG.
 
-[Notes de version](https://github.com/Alcide-cad/ALCIDE-Bureau/releases/tag/v1.2.0-r6) · [Empreinte SHA-256 de l’installeur](https://github.com/Alcide-cad/ALCIDE-Bureau/releases/download/v1.2.0-r6/Installer-ALCIDE-Bureau-1.2.0-Compte.exe.sha256)
+[Notes de version](https://github.com/Alcide-cad/ALCIDE-Bureau/releases/tag/v1.2.0-r7) · [Empreinte SHA-256 de l’installeur](https://github.com/Alcide-cad/ALCIDE-Bureau/releases/download/v1.2.0-r7/Installer-ALCIDE-Bureau-1.2.0-Compte.exe.sha256)
 
 ## À découvrir dans la 1.2.0
 
