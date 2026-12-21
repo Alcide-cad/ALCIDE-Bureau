@@ -1,29 +1,41 @@
 # ALCIDE Bureau 1.2.0
 
-**Du dessin DWG au carnet de plans A3, sur Windows ou dans le navigateur.**
+**Consultez gratuitement vos DWG sur Windows.** Pour dessiner, modifier et enregistrer, connectez-vous avec votre compte ALCIDE Web.
 
-[Ouvrir ALCIDE Web](https://alcide.scherer-be.fr/alcide-beta/) · [Demander un accès](https://alcide.scherer-be.fr/alcide-beta/demande) · [Gérer mon abonnement](https://alcide.scherer-be.fr/alcide-beta/compte)
+[**Télécharger ALCIDE Bureau 1.2.0 pour Windows 64 bits**](https://github.com/Alcide-cad/ALCIDE-Bureau/releases/download/v1.2.0/Installer-ALCIDE-Bureau-1.2.0-Compte.exe) · [**Ouvrir ALCIDE Web**](https://alcide.scherer-be.fr/alcide-beta/) · [Demander un accès](https://alcide.scherer-be.fr/alcide-beta/demande)
 
-![Interface Windows avec un exemple de fondation en plan, en coupe et en isométrie](images/alcide-bureau.png)
+## Quel mode choisir au démarrage ?
 
-## Vous utilisez déjà la 1.1.61 ?
+| Votre besoin | Bouton | Conditions |
+| --- | --- | --- |
+| Consulter un DWG | **Visionneuse DWG** | Gratuit, sans compte ni abonnement. Cadrez, zoomez, déplacez la vue et affichez ou masquez les calques et les hachures. Aucune modification ni sauvegarde. |
+| Essayer les outils de dessin | **Se connecter** | 14 jours d’essai sans carte bancaire, avec un seul compte pour Windows et le Web. |
+| Continuer à modifier vos plans après l’essai | **Se connecter** | Un abonnement actif est nécessaire. [Gérer mon abonnement](https://alcide.scherer-be.fr/alcide-beta/compte) |
 
-La version 1.2.0 s’installe à côté de la 1.1.61. Vous pouvez conserver vos habitudes et tester la nouvelle version sur une copie de votre dessin. Le nouvel installeur Windows n’est pas encore proposé au téléchargement public.
+**Les 14 jours commencent à la première ouverture en édition.** Si vous avez déjà utilisé 10 jours sur le Web, il vous reste 4 jours sur Windows. Installer ou réinstaller le logiciel ne relance pas l’essai. À son terme, la visionneuse reste gratuite. L’édition nécessite une connexion Internet pour vérifier les droits du compte.
 
-- **Retrouvez vos DWG récents** et enregistrez avec **Ctrl+S**. Autorisez le dossier du dessin pour conserver la version précédente dans un fichier `.bak`.
-- **Composez un carnet** avec plusieurs vues du même modèle. Par exemple, placez le plan au 1/10 et la coupe au 1/20 sur une feuille A3, puis exportez le carnet en PDF.
-- **Essayez AL**, l’assistant de dessin. Les réponses de Muse et Qwen nécessitent Ollama et les modèles installés sur votre ordinateur. Ils ne sont pas fournis dans l’installeur.
+Vous préférez travailler sans installation ? [Utilisez ALCIDE Web](https://alcide.scherer-be.fr/alcide-beta/) dans le navigateur de votre ordinateur ou de votre tablette.
 
-## Un même dessin, plusieurs vues
+![ALCIDE Bureau avec un exemple de fondation en plan, en coupe et en isométrie. Le ruban Coffrage est réservé aux administrateurs.](images/alcide-bureau.png)
 
-![Aperçu de la semelle S01 avec son dé dans la fenêtre 3D](images/coffrage-3d.png)
+## Passer de la 1.1.61 à la 1.2.0
 
-La semelle et le dé de cette démonstration sont paramétriques. Quand leurs dimensions changent, les étiquettes, la coupe et l’isométrie associatives suivent. **Le module Coffrage 3D illustré ici est pour l’instant réservé aux administrateurs.**
+1. Enregistrez vos dessins en cours. Téléchargez puis exécutez **Installer-ALCIDE-Bureau-1.2.0-Compte.exe** (270 Mo).
+2. Ouvrez **ALCIDE Bureau 1.2.0 Compte** depuis le menu Démarrer. La 1.2.0 s’installe à côté de la 1.1.61 et conserve son propre profil.
+3. Choisissez **Visionneuse DWG** pour consulter un plan ou **Se connecter** pour l’éditer. Pour votre premier essai, travaillez sur une copie de votre DWG.
 
-## Quel accès choisir ?
+[Notes de version](https://github.com/Alcide-cad/ALCIDE-Bureau/releases/tag/v1.2.0) · [Empreinte SHA-256 de l’installeur](https://github.com/Alcide-cad/ALCIDE-Bureau/releases/download/v1.2.0/Installer-ALCIDE-Bureau-1.2.0-Compte.exe.sha256)
 
-**ALCIDE Web est disponible dès maintenant.** [Ouvrez-le en ligne](https://alcide.scherer-be.fr/alcide-beta/) depuis votre ordinateur ou votre tablette.
+## À découvrir dans la 1.2.0
 
-La distribution Windows est prévue avec le même compte et les mêmes 14 jours d’essai que la version Web. Passer de l’une à l’autre ne redémarre pas l’essai. Après l’essai, l’édition nécessite un abonnement actif. La visionneuse Windows est prévue pour consulter les DWG sans compte.
+- **Sauvegarde DWG** — retrouvez vos fichiers récents et enregistrez avec **Ctrl+S**. Autorisez l’accès au dossier du dessin pour conserver la version précédente dans un fichier `.bak`.
+- **Carnets de plans** — combinez plusieurs vues à différentes échelles sur une feuille A3, puis exportez une feuille ou le carnet en PDF.
+- **Assistant AL** — activez-le dans les paramètres. Les réponses locales de Muse et Qwen nécessitent Ollama et les modèles correspondants, fournis séparément.
 
-Ce dépôt présente les nouveautés de la version Windows. Pour signaler un problème, précisez la version, les étapes et le message affiché. Ne publiez aucun plan client ni renseignement confidentiel.
+## Aperçu du coffrage 3D · accès administrateur
+
+![Semelle S01 et dé dans la vue 3D d’ALCIDE](images/coffrage-3d.png)
+
+Dans cet exemple, la coupe, les étiquettes et l’isométrie suivent les dimensions de la semelle et du dé. Le module Coffrage 3D visible sur ces captures reste réservé aux administrateurs. Il ne fait pas partie de l’essai ni de l’abonnement standard.
+
+Pour [signaler un problème](https://github.com/Alcide-cad/ALCIDE-Bureau/issues), précisez la version, les étapes et le message affiché. Les signalements sont publics. Ne joignez aucun plan client ni renseignement confidentiel.
