@@ -1,8 +1,8 @@
-# ALCIDE Bureau 1.3.0 · Révision 2
+# ALCIDE Bureau 1.3.0 · Révision 3
 
 **Consultez gratuitement vos DWG sur Windows.** Pour dessiner, modifier et enregistrer, connectez-vous avec votre compte ALCIDE Web.
 
-[**Télécharger ALCIDE Bureau 1.3.0 révision 2 pour Windows 64 bits**](https://github.com/Alcide-cad/ALCIDE-Bureau/releases/download/v1.3.0-r2/Installer-ALCIDE-Bureau-1.3.0-Compte.exe) · [**Ouvrir ALCIDE Web**](https://alcide.scherer-be.fr/alcide-beta/) · [Demander un accès](https://alcide.scherer-be.fr/alcide-beta/demande)
+[**Télécharger ALCIDE Bureau 1.3.0 révision 3 pour Windows 64 bits**](https://github.com/Alcide-cad/ALCIDE-Bureau/releases/download/v1.3.0-r3/Installer-ALCIDE-Bureau-1.3.0-Compte.exe) · [**Ouvrir ALCIDE Web**](https://alcide.scherer-be.fr/alcide-beta/) · [Demander un accès](https://alcide.scherer-be.fr/alcide-beta/demande)
 
 ## Quel mode choisir au démarrage ?
 
@@ -20,13 +20,13 @@ Vous préférez travailler sans installation ? [Utilisez ALCIDE Web](https://alc
 
 ## Installer ou mettre à jour ALCIDE Bureau
 
-**Correctif Ctrl+S.** Cette révision corrige l’enregistrement des BS et de leurs impacts dans les DWG au format 2018, y compris lorsque des calques sont masqués ou verrouillés. Si vous avez déjà la 1.3.0 initiale, installez cette révision pour bénéficier du correctif.
+**Correctifs de la révision 3.** Vous pouvez exporter un DXF R12 en DWG 2018, y compris le dessin d’exemple intégré. Cette mise à jour reprend aussi le correctif Ctrl+S pour les BS et leurs impacts dans les DWG 2018 avec des calques masqués ou verrouillés.
 
 1. Enregistrez vos dessins et fermez ALCIDE Bureau. Téléchargez puis exécutez **Installer-ALCIDE-Bureau-1.3.0-Compte.exe** (274 Mo).
 2. Ouvrez **ALCIDE Bureau 1.3.0 Compte** depuis le menu Démarrer. Cette révision met à jour les versions 1.2.0 et 1.3.0 Compte et reste distincte de la 1.1.61.
 3. Choisissez **Visionneuse DWG** pour consulter un plan ou **Se connecter** pour l’éditer. Pour votre premier essai, travaillez sur une copie de votre DWG.
 
-[Notes de version](https://github.com/Alcide-cad/ALCIDE-Bureau/releases/tag/v1.3.0-r2) · [Empreinte SHA-256 de l’installeur](https://github.com/Alcide-cad/ALCIDE-Bureau/releases/download/v1.3.0-r2/Installer-ALCIDE-Bureau-1.3.0-Compte.exe.sha256)
+[Notes de version](https://github.com/Alcide-cad/ALCIDE-Bureau/releases/tag/v1.3.0-r3) · [Empreinte SHA-256 de l’installeur](https://github.com/Alcide-cad/ALCIDE-Bureau/releases/download/v1.3.0-r3/Installer-ALCIDE-Bureau-1.3.0-Compte.exe.sha256)
 
 ## À découvrir dans la 1.3.0
 
