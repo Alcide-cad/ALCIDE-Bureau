@@ -1,8 +1,21 @@
-# ALCIDE Bureau 1.3.0 · Révision 3
+# ALCIDE Bureau 1.4.0
 
 **Consultez gratuitement vos DWG sur Windows.** Pour dessiner, modifier et enregistrer, connectez-vous avec votre compte ALCIDE Web.
 
-[**Télécharger ALCIDE Bureau 1.3.0 révision 3 pour Windows 64 bits**](https://github.com/Alcide-cad/ALCIDE-Bureau/releases/download/v1.3.0-r3/Installer-ALCIDE-Bureau-1.3.0-Compte.exe) · [**Ouvrir ALCIDE Web**](https://alcide.scherer-be.fr/alcide-beta/) · [Demander un accès](https://alcide.scherer-be.fr/alcide-beta/demande)
+[**Télécharger ALCIDE Bureau 1.4.0 pour Windows 64 bits**](https://github.com/Alcide-cad/ALCIDE-Bureau/releases/download/v1.4.0/Installer-ALCIDE-Bureau-1.4.0-Compte.exe) · [**Ouvrir ALCIDE Web**](https://alcide.scherer-be.fr/alcide-beta/) · [Demander un accès](https://alcide.scherer-be.fr/alcide-beta/demande)
+
+## La nouvelle palette Calques
+
+Sur un plan chargé, dépliez le calque **Axes** pour sélectionner uniquement l’axe B. Vous pouvez aussi rechercher un repère ou filtrer les objets par type.
+
+![Palette Calques avec le calque Murs épinglé sur un plan de démonstration](images/calques-140.png)
+
+- **Retrouver un calque** — recherchez son nom ou filtrez la liste pour voir les calques visibles, masqués, verrouillés ou utilisés.
+- **Garder vos calques à portée de main** — faites un clic droit sur un calque et choisissez **Épingler ce calque**. Cliquez sur l’étoile pour retrouver vos calques épinglés.
+- **Isoler un calque** — maintenez **Alt** et cliquez sur son œil. Répétez le geste sur le même œil pour rétablir l’affichage précédent.
+- **Sélectionner plusieurs calques** — cochez le premier, puis maintenez **Maj** et cliquez sur la case du dernier pour cocher toute la plage visible.
+
+- **Ajuster la largeur** — faites glisser la bordure de la palette. Un double-clic rétablit les 280 px par défaut sur ordinateur.
 
 ## Quel mode choisir au démarrage ?
 
@@ -20,18 +33,15 @@ Vous préférez travailler sans installation ? [Utilisez ALCIDE Web](https://alc
 
 ## Installer ou mettre à jour ALCIDE Bureau
 
-**Correctifs de la révision 3.** Vous pouvez exporter un DXF R12 en DWG 2018, y compris le dessin d’exemple intégré. Cette mise à jour reprend aussi le correctif Ctrl+S pour les BS et leurs impacts dans les DWG 2018 avec des calques masqués ou verrouillés.
-
-1. Enregistrez vos dessins et fermez ALCIDE Bureau. Téléchargez puis exécutez **Installer-ALCIDE-Bureau-1.3.0-Compte.exe** (274 Mo).
-2. Ouvrez **ALCIDE Bureau 1.3.0 Compte** depuis le menu Démarrer. Cette révision met à jour les versions 1.2.0 et 1.3.0 Compte et reste distincte de la 1.1.61.
+1. Enregistrez vos dessins et fermez ALCIDE Bureau. Téléchargez puis exécutez **Installer-ALCIDE-Bureau-1.4.0-Compte.exe** (274 Mo). L’installeur n’est pas signé numériquement.
+2. Ouvrez **ALCIDE Bureau 1.4.0 Compte** depuis le menu Démarrer. Cette version met à jour les éditions 1.2.0 et 1.3.0 Compte et reste distincte de la 1.1.61.
 3. Choisissez **Visionneuse DWG** pour consulter un plan ou **Se connecter** pour l’éditer. Pour votre premier essai, travaillez sur une copie de votre DWG.
 
-[Notes de version](https://github.com/Alcide-cad/ALCIDE-Bureau/releases/tag/v1.3.0-r3) · [Empreinte SHA-256 de l’installeur](https://github.com/Alcide-cad/ALCIDE-Bureau/releases/download/v1.3.0-r3/Installer-ALCIDE-Bureau-1.3.0-Compte.exe.sha256)
+[Notes de version](https://github.com/Alcide-cad/ALCIDE-Bureau/releases/tag/v1.4.0) · [Empreinte SHA-256 de l’installeur](https://github.com/Alcide-cad/ALCIDE-Bureau/releases/download/v1.4.0/Installer-ALCIDE-Bureau-1.4.0-Compte.exe.sha256)
 
-## À découvrir dans la 1.3.0
+## Autres outils à découvrir
 
 - **Alignement des BS en 2D** — ouvrez **Coffrage → Maçonnerie → Générer BS** pour aligner les chaînages verticaux entre étages et contrôler leurs impacts sur le niveau inférieur.
-
 - **Sauvegarde DWG** — retrouvez vos fichiers récents et enregistrez avec **Ctrl+S**. ALCIDE vérifie la copie de la version précédente avant de remplacer le DWG. Si le dossier le permet, le fichier `.bak` se trouve à côté du dessin.
 - **Carnets de plans** — combinez plusieurs vues à différentes échelles sur une feuille A3, puis exportez une feuille ou le carnet en PDF.
 - **Assistant AL** — activez-le dans les paramètres. Les réponses locales de Muse et Qwen nécessitent Ollama et les modèles correspondants, fournis séparément.
