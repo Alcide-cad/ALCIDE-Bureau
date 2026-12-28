@@ -1,8 +1,8 @@
-# ALCIDE Bureau 1.2.0
+# ALCIDE Bureau 1.3.0
 
 **Consultez gratuitement vos DWG sur Windows.** Pour dessiner, modifier et enregistrer, connectez-vous avec votre compte ALCIDE Web.
 
-[**Télécharger ALCIDE Bureau 1.2.0 pour Windows 64 bits**](https://github.com/Alcide-cad/ALCIDE-Bureau/releases/download/v1.2.0-r7/Installer-ALCIDE-Bureau-1.2.0-Compte.exe) · [**Ouvrir ALCIDE Web**](https://alcide.scherer-be.fr/alcide-beta/) · [Demander un accès](https://alcide.scherer-be.fr/alcide-beta/demande)
+[**Télécharger ALCIDE Bureau 1.3.0 pour Windows 64 bits**](https://github.com/Alcide-cad/ALCIDE-Bureau/releases/download/v1.3.0/Installer-ALCIDE-Bureau-1.3.0-Compte.exe) · [**Ouvrir ALCIDE Web**](https://alcide.scherer-be.fr/alcide-beta/) · [Demander un accès](https://alcide.scherer-be.fr/alcide-beta/demande)
 
 ## Quel mode choisir au démarrage ?
 
@@ -16,26 +16,28 @@
 
 Vous préférez travailler sans installation ? [Utilisez ALCIDE Web](https://alcide.scherer-be.fr/alcide-beta/) dans le navigateur de votre ordinateur ou de votre tablette.
 
-![ALCIDE Bureau avec un exemple de fondation en plan, en coupe et en isométrie. Le ruban Coffrage est réservé aux administrateurs.](images/alcide-bureau.png)
+![ALCIDE Bureau avec un exemple de fondation en plan, en coupe et en isométrie.](images/alcide-bureau.png)
 
-## Passer de la 1.1.61 à la 1.2.0
+## Installer ou mettre à jour ALCIDE Bureau
 
-1. Enregistrez vos dessins en cours. Téléchargez puis exécutez **Installer-ALCIDE-Bureau-1.2.0-Compte.exe** (270 Mo).
-2. Ouvrez **ALCIDE Bureau 1.2.0 Compte** depuis le menu Démarrer. La 1.2.0 s’installe à côté de la 1.1.61 et conserve son propre profil.
+1. Enregistrez vos dessins et fermez ALCIDE Bureau. Téléchargez puis exécutez **Installer-ALCIDE-Bureau-1.3.0-Compte.exe** (274 Mo).
+2. Ouvrez **ALCIDE Bureau 1.3.0 Compte** depuis le menu Démarrer. La 1.3.0 met à jour la version 1.2.0 Compte et reste distincte de la 1.1.61.
 3. Choisissez **Visionneuse DWG** pour consulter un plan ou **Se connecter** pour l’éditer. Pour votre premier essai, travaillez sur une copie de votre DWG.
 
-[Notes de version](https://github.com/Alcide-cad/ALCIDE-Bureau/releases/tag/v1.2.0-r7) · [Empreinte SHA-256 de l’installeur](https://github.com/Alcide-cad/ALCIDE-Bureau/releases/download/v1.2.0-r7/Installer-ALCIDE-Bureau-1.2.0-Compte.exe.sha256)
+[Notes de version](https://github.com/Alcide-cad/ALCIDE-Bureau/releases/tag/v1.3.0) · [Empreinte SHA-256 de l’installeur](https://github.com/Alcide-cad/ALCIDE-Bureau/releases/download/v1.3.0/Installer-ALCIDE-Bureau-1.3.0-Compte.exe.sha256)
 
-## À découvrir dans la 1.2.0
+## À découvrir dans la 1.3.0
+
+- **Alignement des BS en 2D** — ouvrez **Coffrage → Maçonnerie → Générer BS** pour aligner les chaînages verticaux entre étages et contrôler leurs impacts sur le niveau inférieur.
 
 - **Sauvegarde DWG** — retrouvez vos fichiers récents et enregistrez avec **Ctrl+S**. Autorisez l’accès au dossier du dessin pour conserver la version précédente dans un fichier `.bak`.
 - **Carnets de plans** — combinez plusieurs vues à différentes échelles sur une feuille A3, puis exportez une feuille ou le carnet en PDF.
 - **Assistant AL** — activez-le dans les paramètres. Les réponses locales de Muse et Qwen nécessitent Ollama et les modèles correspondants, fournis séparément.
 
-## Aperçu du coffrage 3D · accès administrateur
+## Aperçu du coffrage 3D
 
 ![Semelle S01 et dé dans la vue 3D d’ALCIDE](images/coffrage-3d.png)
 
-Dans cet exemple, la coupe, les étiquettes et l’isométrie suivent les dimensions de la semelle et du dé. Le module Coffrage 3D visible sur ces captures reste réservé aux administrateurs. Il ne fait pas partie de l’essai ni de l’abonnement standard.
+Dans cet exemple, la coupe, les étiquettes et l’isométrie suivent les dimensions de la semelle et du dé. Les outils de coffrage sont disponibles en mode édition.
 
 Pour [signaler un problème](https://github.com/Alcide-cad/ALCIDE-Bureau/issues), précisez la version, les étapes et le message affiché. Les signalements sont publics. Ne joignez aucun plan client ni renseignement confidentiel.
