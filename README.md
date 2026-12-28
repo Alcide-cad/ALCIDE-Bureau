@@ -1,8 +1,8 @@
-# ALCIDE Bureau 1.3.0
+# ALCIDE Bureau 1.3.0 · Révision 2
 
 **Consultez gratuitement vos DWG sur Windows.** Pour dessiner, modifier et enregistrer, connectez-vous avec votre compte ALCIDE Web.
 
-[**Télécharger ALCIDE Bureau 1.3.0 pour Windows 64 bits**](https://github.com/Alcide-cad/ALCIDE-Bureau/releases/download/v1.3.0/Installer-ALCIDE-Bureau-1.3.0-Compte.exe) · [**Ouvrir ALCIDE Web**](https://alcide.scherer-be.fr/alcide-beta/) · [Demander un accès](https://alcide.scherer-be.fr/alcide-beta/demande)
+[**Télécharger ALCIDE Bureau 1.3.0 révision 2 pour Windows 64 bits**](https://github.com/Alcide-cad/ALCIDE-Bureau/releases/download/v1.3.0-r2/Installer-ALCIDE-Bureau-1.3.0-Compte.exe) · [**Ouvrir ALCIDE Web**](https://alcide.scherer-be.fr/alcide-beta/) · [Demander un accès](https://alcide.scherer-be.fr/alcide-beta/demande)
 
 ## Quel mode choisir au démarrage ?
 
@@ -20,17 +20,19 @@ Vous préférez travailler sans installation ? [Utilisez ALCIDE Web](https://alc
 
 ## Installer ou mettre à jour ALCIDE Bureau
 
+**Correctif Ctrl+S.** Cette révision corrige l’enregistrement des BS et de leurs impacts dans les DWG au format 2018, y compris lorsque des calques sont masqués ou verrouillés. Si vous avez déjà la 1.3.0 initiale, installez cette révision pour bénéficier du correctif.
+
 1. Enregistrez vos dessins et fermez ALCIDE Bureau. Téléchargez puis exécutez **Installer-ALCIDE-Bureau-1.3.0-Compte.exe** (274 Mo).
-2. Ouvrez **ALCIDE Bureau 1.3.0 Compte** depuis le menu Démarrer. La 1.3.0 met à jour la version 1.2.0 Compte et reste distincte de la 1.1.61.
+2. Ouvrez **ALCIDE Bureau 1.3.0 Compte** depuis le menu Démarrer. Cette révision met à jour les versions 1.2.0 et 1.3.0 Compte et reste distincte de la 1.1.61.
 3. Choisissez **Visionneuse DWG** pour consulter un plan ou **Se connecter** pour l’éditer. Pour votre premier essai, travaillez sur une copie de votre DWG.
 
-[Notes de version](https://github.com/Alcide-cad/ALCIDE-Bureau/releases/tag/v1.3.0) · [Empreinte SHA-256 de l’installeur](https://github.com/Alcide-cad/ALCIDE-Bureau/releases/download/v1.3.0/Installer-ALCIDE-Bureau-1.3.0-Compte.exe.sha256)
+[Notes de version](https://github.com/Alcide-cad/ALCIDE-Bureau/releases/tag/v1.3.0-r2) · [Empreinte SHA-256 de l’installeur](https://github.com/Alcide-cad/ALCIDE-Bureau/releases/download/v1.3.0-r2/Installer-ALCIDE-Bureau-1.3.0-Compte.exe.sha256)
 
 ## À découvrir dans la 1.3.0
 
 - **Alignement des BS en 2D** — ouvrez **Coffrage → Maçonnerie → Générer BS** pour aligner les chaînages verticaux entre étages et contrôler leurs impacts sur le niveau inférieur.
 
-- **Sauvegarde DWG** — retrouvez vos fichiers récents et enregistrez avec **Ctrl+S**. Autorisez l’accès au dossier du dessin pour conserver la version précédente dans un fichier `.bak`.
+- **Sauvegarde DWG** — retrouvez vos fichiers récents et enregistrez avec **Ctrl+S**. ALCIDE vérifie la copie de la version précédente avant de remplacer le DWG. Si le dossier le permet, le fichier `.bak` se trouve à côté du dessin.
 - **Carnets de plans** — combinez plusieurs vues à différentes échelles sur une feuille A3, puis exportez une feuille ou le carnet en PDF.
 - **Assistant AL** — activez-le dans les paramètres. Les réponses locales de Muse et Qwen nécessitent Ollama et les modèles correspondants, fournis séparément.
 
