@@ -1,10 +1,17 @@
-# ALCIDE Bureau 1.4.0
+# ALCIDE Bureau 1.4.0 · Révision 2
 
 **Consultez gratuitement vos DWG sur Windows.** Pour dessiner, modifier et enregistrer, connectez-vous avec votre compte ALCIDE Web.
 
-[**Télécharger ALCIDE Bureau 1.4.0 pour Windows 64 bits**](https://github.com/Alcide-cad/ALCIDE-Bureau/releases/download/v1.4.0/Installer-ALCIDE-Bureau-1.4.0-Compte.exe) · [**Ouvrir ALCIDE Web**](https://alcide.scherer-be.fr/alcide-beta/) · [Demander un accès](https://alcide.scherer-be.fr/alcide-beta/demande)
+[**Télécharger ALCIDE Bureau 1.4.0 révision 2 pour Windows 64 bits**](https://github.com/Alcide-cad/ALCIDE-Bureau/releases/download/v1.4.0-r2/Installer-ALCIDE-Bureau-1.4.0-Compte.exe) · [**Ouvrir ALCIDE Web**](https://alcide.scherer-be.fr/alcide-beta/) · [Demander un accès](https://alcide.scherer-be.fr/alcide-beta/demande)
 
-## La nouvelle palette Calques
+## Dessin 2D et sauvegarde DWG
+
+- **Reprendre un remplissage.** Faites un clic droit dans la zone, choisissez **Reprendre cet outil et ses paramètres**, puis cliquez dans le nouveau contour. Le calque, la couleur et la transparence sont repris. Un aplat à 35 % reste affiché à 35 % après enregistrement et réouverture du DWG.
+- **Corriger une hachure.** Sélectionnez la hachure puis utilisez **Ajouter une zone** ou **Soustraire une zone** dans la palette. Vous pouvez retirer une bande d’isolant sans effacer le motif du mur. Si plusieurs objets se superposent, le clic droit conserve le choix effectué dans la liste.
+- **Lire les impacts.** Les hachures des murs et leurs impacts associés conservent leurs motifs et leurs orientations après réouverture. Les traits restent opaques.
+- **Retrouver un axe.** En sélectionnant un axe depuis la palette Calques, vous gardez son arborescence ouverte.
+
+## Palette Calques
 
 Sur un plan chargé, dépliez le calque **Axes** pour sélectionner uniquement l’axe B. Vous pouvez aussi rechercher un repère ou filtrer les objets par type.
 
@@ -34,10 +41,10 @@ Vous préférez travailler sans installation ? [Utilisez ALCIDE Web](https://alc
 ## Installer ou mettre à jour ALCIDE Bureau
 
 1. Enregistrez vos dessins et fermez ALCIDE Bureau. Téléchargez puis exécutez **Installer-ALCIDE-Bureau-1.4.0-Compte.exe** (274 Mo). L’installeur n’est pas signé numériquement.
-2. Ouvrez **ALCIDE Bureau 1.4.0 Compte** depuis le menu Démarrer. Cette version met à jour les éditions 1.2.0 et 1.3.0 Compte et reste distincte de la 1.1.61.
+2. Ouvrez **ALCIDE Bureau 1.4.0 Compte** depuis le menu Démarrer. Cette révision met à jour les éditions Compte 1.2.0, 1.3.0 et 1.4.0. Le numéro affiché dans Windows reste 1.4.0.
 3. Choisissez **Visionneuse DWG** pour consulter un plan ou **Se connecter** pour l’éditer. Pour votre premier essai, travaillez sur une copie de votre DWG.
 
-[Notes de version](https://github.com/Alcide-cad/ALCIDE-Bureau/releases/tag/v1.4.0) · [Empreinte SHA-256 de l’installeur](https://github.com/Alcide-cad/ALCIDE-Bureau/releases/download/v1.4.0/Installer-ALCIDE-Bureau-1.4.0-Compte.exe.sha256)
+[Notes de version](https://github.com/Alcide-cad/ALCIDE-Bureau/releases/tag/v1.4.0-r2) · [Empreinte SHA-256 de l’installeur](https://github.com/Alcide-cad/ALCIDE-Bureau/releases/download/v1.4.0-r2/Installer-ALCIDE-Bureau-1.4.0-Compte.exe.sha256)
 
 ## Autres outils à découvrir
 
