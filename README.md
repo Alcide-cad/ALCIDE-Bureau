@@ -1,8 +1,14 @@
-# ALCIDE Bureau 1.4.0 · Révision 2
+# ALCIDE Bureau 1.4.0 · Révision 3
 
 **Consultez gratuitement vos DWG sur Windows.** Pour dessiner, modifier et enregistrer, connectez-vous avec votre compte ALCIDE Web.
 
-[**Télécharger ALCIDE Bureau 1.4.0 révision 2 pour Windows 64 bits**](https://github.com/Alcide-cad/ALCIDE-Bureau/releases/download/v1.4.0-r2/Installer-ALCIDE-Bureau-1.4.0-Compte.exe) · [**Ouvrir ALCIDE Web**](https://alcide.scherer-be.fr/alcide-beta/) · [Demander un accès](https://alcide.scherer-be.fr/alcide-beta/demande)
+[**Télécharger ALCIDE Bureau 1.4.0 révision 3 pour Windows 64 bits**](https://github.com/Alcide-cad/ALCIDE-Bureau/releases/download/v1.4.0-r3/Installer-ALCIDE-Bureau-1.4.0-Compte.exe) · [**Ouvrir ALCIDE Web**](https://alcide.scherer-be.fr/alcide-beta/) · [Demander un accès](https://alcide.scherer-be.fr/alcide-beta/demande)
+
+## Ruban et commande Exploser
+
+- **Exploser sur place.** Ouvrez **Dessin → Blocs → Exploser**. Sélectionnez les blocs, groupes ou polylignes simples sans remplissage, puis validez avec **Entrée** ou un clic droit. Si les objets sont déjà sélectionnés, la commande agit immédiatement dans le dessin ouvert. **Échap** annule la sélection en cours et **Ctrl+Z** annule la décomposition.
+- **Retrouver un outil.** Avec **Ctrl+K**, chaque commande apparaît une seule fois. Le bouton **+** suivi d’un nombre affiche les outils masqués. Cliquez sur le titre du groupe pour voir la liste complète. Vous conservez vos favoris et vos raccourcis.
+- **Déplacer ou copier à une distance précise.** Retrouvez les deux commandes dans **Modification → Distances précises**.
 
 ## Dessin 2D et sauvegarde DWG
 
@@ -44,7 +50,7 @@ Vous préférez travailler sans installation ? [Utilisez ALCIDE Web](https://alc
 2. Ouvrez **ALCIDE Bureau 1.4.0 Compte** depuis le menu Démarrer. Cette révision met à jour les éditions Compte 1.2.0, 1.3.0 et 1.4.0. Le numéro affiché dans Windows reste 1.4.0.
 3. Choisissez **Visionneuse DWG** pour consulter un plan ou **Se connecter** pour l’éditer. Pour votre premier essai, travaillez sur une copie de votre DWG.
 
-[Notes de version](https://github.com/Alcide-cad/ALCIDE-Bureau/releases/tag/v1.4.0-r2) · [Empreinte SHA-256 de l’installeur](https://github.com/Alcide-cad/ALCIDE-Bureau/releases/download/v1.4.0-r2/Installer-ALCIDE-Bureau-1.4.0-Compte.exe.sha256)
+[Notes de version](https://github.com/Alcide-cad/ALCIDE-Bureau/releases/tag/v1.4.0-r3) · [Empreinte SHA-256 de l’installeur](https://github.com/Alcide-cad/ALCIDE-Bureau/releases/download/v1.4.0-r3/Installer-ALCIDE-Bureau-1.4.0-Compte.exe.sha256)
 
 ## Autres outils à découvrir
 
