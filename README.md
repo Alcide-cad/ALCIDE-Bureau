@@ -1,8 +1,14 @@
-# ALCIDE Bureau 1.4.0 · Révision 3
+# ALCIDE Bureau 1.4.0 · Révision 4
 
 **Consultez gratuitement vos DWG sur Windows.** Pour dessiner, modifier et enregistrer, connectez-vous avec votre compte ALCIDE Web.
 
-[**Télécharger ALCIDE Bureau 1.4.0 révision 3 pour Windows 64 bits**](https://github.com/Alcide-cad/ALCIDE-Bureau/releases/download/v1.4.0-r3/Installer-ALCIDE-Bureau-1.4.0-Compte.exe) · [**Ouvrir ALCIDE Web**](https://alcide.scherer-be.fr/alcide-beta/) · [Demander un accès](https://alcide.scherer-be.fr/alcide-beta/demande)
+[**Télécharger ALCIDE Bureau 1.4.0 révision 4 pour Windows 64 bits**](https://github.com/Alcide-cad/ALCIDE-Bureau/releases/download/v1.4.0-r4/Installer-ALCIDE-Bureau-1.4.0-Compte.exe) · [**Ouvrir ALCIDE Web**](https://alcide.scherer-be.fr/alcide-beta/) · [Demander un accès](https://alcide.scherer-be.fr/alcide-beta/demande)
+
+## Impacts associatifs
+
+- **Mettre les impacts au premier plan.** Sélectionnez les impacts, ouvrez **Propriétés → Ordre de priorité d’affichage** et faites glisser **Position** vers **Devant**. Les contours, les hachures associées et les reports de BS restent ensemble, même si les remplissages sont réglés à l’arrière-plan.
+- **Superposer les niveaux.** Déplacez les impacts sur le plan du niveau inférieur. Ils gardent le décalage choisi et restent liés aux éléments d’origine. Modifiez un mur, puis appuyez sur **F8** pour actualiser le dessin.
+- **Reprendre le travail après enregistrement.** Le DWG conserve la position et l’ordre des impacts après **Ctrl+S** et réouverture. Si vous modifiez de nouveau le mur, son impact et ses hachures suivent.
 
 ## Ruban et commande Exploser
 
@@ -50,7 +56,7 @@ Vous préférez travailler sans installation ? [Utilisez ALCIDE Web](https://alc
 2. Ouvrez **ALCIDE Bureau 1.4.0 Compte** depuis le menu Démarrer. Cette révision met à jour les éditions Compte 1.2.0, 1.3.0 et 1.4.0. Le numéro affiché dans Windows reste 1.4.0.
 3. Choisissez **Visionneuse DWG** pour consulter un plan ou **Se connecter** pour l’éditer. Pour votre premier essai, travaillez sur une copie de votre DWG.
 
-[Notes de version](https://github.com/Alcide-cad/ALCIDE-Bureau/releases/tag/v1.4.0-r3) · [Empreinte SHA-256 de l’installeur](https://github.com/Alcide-cad/ALCIDE-Bureau/releases/download/v1.4.0-r3/Installer-ALCIDE-Bureau-1.4.0-Compte.exe.sha256)
+[Notes de version](https://github.com/Alcide-cad/ALCIDE-Bureau/releases/tag/v1.4.0-r4) · [Empreinte SHA-256 de l’installeur](https://github.com/Alcide-cad/ALCIDE-Bureau/releases/download/v1.4.0-r4/Installer-ALCIDE-Bureau-1.4.0-Compte.exe.sha256)
 
 ## Autres outils à découvrir
 
