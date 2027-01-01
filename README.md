@@ -1,8 +1,20 @@
-# ALCIDE Bureau 1.4.0 · Révision 4
+# ALCIDE Bureau 1.4.0 · Révision 5
 
 **Consultez gratuitement vos DWG sur Windows.** Pour dessiner, modifier et enregistrer, connectez-vous avec votre compte ALCIDE Web.
 
-[**Télécharger ALCIDE Bureau 1.4.0 révision 4 pour Windows 64 bits**](https://github.com/Alcide-cad/ALCIDE-Bureau/releases/download/v1.4.0-r4/Installer-ALCIDE-Bureau-1.4.0-Compte.exe) · [**Ouvrir ALCIDE Web**](https://alcide.scherer-be.fr/alcide-beta/) · [Demander un accès](https://alcide.scherer-be.fr/alcide-beta/demande)
+[**Télécharger ALCIDE Bureau 1.4.0 révision 5 pour Windows 64 bits**](https://github.com/Alcide-cad/ALCIDE-Bureau/releases/download/v1.4.0-r5/Installer-ALCIDE-Bureau-1.4.0-Compte.exe) · [**Ouvrir ALCIDE Web**](https://alcide.scherer-be.fr/alcide-beta/) · [Demander un accès](https://alcide.scherer-be.fr/alcide-beta/demande)
+
+## Repérage des BS et FA et contrôle du coffrage
+
+- **Générer les BS.** Dans le ruban **Coffrage**, vérifiez les propositions aux tableaux des ouvertures, aux angles, aux jonctions en T et au droit des poutres. Les BS intermédiaires se répartissent entre les appuis. Le générateur évite de doubler un angle proche et tient compte des abouts contre poteau.
+- **Générer les FA.** Les attentes se repèrent au niveau inférieur. Par exemple, les attentes des BS du R+1 figurent sur le RDC. Le générateur tient compte des BS, CV et poteaux déjà présents pour éviter les doublons.
+- **Contrôler les reports sur poteaux.** Quand le BS reste entièrement dans l’emprise du poteau, il garde sa position à l’angle, sans attente supplémentaire. Le contrôleur indique les décalages et distingue les cas en bord de poteau. Cliquez sur un signalement pour retrouver la zone dans le dessin.
+
+Ces propositions de dessin sont à vérifier au regard de l’étude de structure du projet.
+
+### Déplacer avec Tab
+
+Sélectionnez **Déplacer**, puis un ou plusieurs objets. **Tab** ouvre directement **ΔX**, puis **Tab** passe à **ΔY**. Laissez vide l’axe qui doit rester fixe. Pour monter la sélection de 50 cm, appuyez deux fois sur **Tab**, tapez **50** puis **Entrée**. Aucun clic de départ supplémentaire n’est nécessaire. Vous pouvez aussi choisir un point de base à la souris.
 
 ## Impacts associatifs
 
@@ -56,7 +68,7 @@ Vous préférez travailler sans installation ? [Utilisez ALCIDE Web](https://alc
 2. Ouvrez **ALCIDE Bureau 1.4.0 Compte** depuis le menu Démarrer. Cette révision met à jour les éditions Compte 1.2.0, 1.3.0 et 1.4.0. Le numéro affiché dans Windows reste 1.4.0.
 3. Choisissez **Visionneuse DWG** pour consulter un plan ou **Se connecter** pour l’éditer. Pour votre premier essai, travaillez sur une copie de votre DWG.
 
-[Notes de version](https://github.com/Alcide-cad/ALCIDE-Bureau/releases/tag/v1.4.0-r4) · [Empreinte SHA-256 de l’installeur](https://github.com/Alcide-cad/ALCIDE-Bureau/releases/download/v1.4.0-r4/Installer-ALCIDE-Bureau-1.4.0-Compte.exe.sha256)
+[Notes de version](https://github.com/Alcide-cad/ALCIDE-Bureau/releases/tag/v1.4.0-r5) · [Empreinte SHA-256 de l’installeur](https://github.com/Alcide-cad/ALCIDE-Bureau/releases/download/v1.4.0-r5/Installer-ALCIDE-Bureau-1.4.0-Compte.exe.sha256)
 
 ## Autres outils à découvrir
 
