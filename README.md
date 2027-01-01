@@ -1,8 +1,21 @@
-# ALCIDE Bureau 1.4.0 · Révision 5
+# ALCIDE Bureau 1.5.0
 
 **Consultez gratuitement vos DWG sur Windows.** Pour dessiner, modifier et enregistrer, connectez-vous avec votre compte ALCIDE Web.
 
-[**Télécharger ALCIDE Bureau 1.4.0 révision 5 pour Windows 64 bits**](https://github.com/Alcide-cad/ALCIDE-Bureau/releases/download/v1.4.0-r5/Installer-ALCIDE-Bureau-1.4.0-Compte.exe) · [**Ouvrir ALCIDE Web**](https://alcide.scherer-be.fr/alcide-beta/) · [Demander un accès](https://alcide.scherer-be.fr/alcide-beta/demande)
+[**Télécharger ALCIDE Bureau 1.5.0 pour Windows 64 bits**](https://github.com/Alcide-cad/ALCIDE-Bureau/releases/download/v1.5.0/Installer-ALCIDE-Bureau-1.5.0-Compte.exe) · [**Ouvrir ALCIDE Web**](https://alcide.scherer-be.fr/alcide-beta/) · [Demander un accès](https://alcide.scherer-be.fr/alcide-beta/demande)
+
+## Nouveautés de la 1.5.0
+
+Dans **Coffrage → Annoter un étage**, la numérotation des poteaux passe à la dizaine suivante à chaque changement de niveau. Avec huit poteaux au vide sanitaire et huit au rez-de-chaussée, vous obtenez **P1 à P8**, puis **P10 à P17**. Le R+1 commence à **P20**. Les numéros déjà attribués restent réservés.
+
+Au **R+1** et en **charpente**, décochez **Linteaux** pour retirer immédiatement les repères de l’aperçu, même si c’était la dernière famille cochée. Vous pouvez les réafficher en recochant la case. Les annotations déjà validées restent dans le dessin.
+
+### Autres nouveautés
+
+- La palette **Propriétés** regroupe les réglages de la sélection.
+- Les attentes au droit d’un linteau se distinguent des attentes en plein mur dans le générateur et le contrôle de coffrage.
+- Les carnets A3 au 1/25 présentent les coupes types de coffrage avant les détails d’armatures. Les fondations et le sous-sol disposent d’une liste de fers. À partir du RDC, les détails sont dessinés en 2D.
+- Les modèles d’armatures portent des numéros. Vous pouvez reprendre un modèle ou partir d’une saisie libre. Vérifiez les valeurs avec l’étude de structure du projet avant de les valider.
 
 ## Repérage des BS et FA et contrôle du coffrage
 
@@ -64,11 +77,11 @@ Vous préférez travailler sans installation ? [Utilisez ALCIDE Web](https://alc
 
 ## Installer ou mettre à jour ALCIDE Bureau
 
-1. Enregistrez vos dessins et fermez ALCIDE Bureau. Téléchargez puis exécutez **Installer-ALCIDE-Bureau-1.4.0-Compte.exe** (274 Mo). L’installeur n’est pas signé numériquement.
-2. Ouvrez **ALCIDE Bureau 1.4.0 Compte** depuis le menu Démarrer. Cette révision met à jour les éditions Compte 1.2.0, 1.3.0 et 1.4.0. Le numéro affiché dans Windows reste 1.4.0.
+1. Enregistrez vos dessins et fermez ALCIDE Bureau. Téléchargez puis exécutez **Installer-ALCIDE-Bureau-1.5.0-Compte.exe** (274 Mo). L’installeur n’est pas signé numériquement.
+2. Ouvrez **ALCIDE Bureau 1.5.0 Compte** depuis le menu Démarrer. Cette version met à jour les éditions Compte 1.2.0, 1.3.0 et 1.4.0.
 3. Choisissez **Visionneuse DWG** pour consulter un plan ou **Se connecter** pour l’éditer. Pour votre premier essai, travaillez sur une copie de votre DWG.
 
-[Notes de version](https://github.com/Alcide-cad/ALCIDE-Bureau/releases/tag/v1.4.0-r5) · [Empreinte SHA-256 de l’installeur](https://github.com/Alcide-cad/ALCIDE-Bureau/releases/download/v1.4.0-r5/Installer-ALCIDE-Bureau-1.4.0-Compte.exe.sha256)
+[Notes de version](https://github.com/Alcide-cad/ALCIDE-Bureau/releases/tag/v1.5.0) · [Empreinte SHA-256 de l’installeur](https://github.com/Alcide-cad/ALCIDE-Bureau/releases/download/v1.5.0/Installer-ALCIDE-Bureau-1.5.0-Compte.exe.sha256)
 
 ## Autres outils à découvrir
 
